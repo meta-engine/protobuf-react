@@ -2,6 +2,19 @@
 
 All notable changes to `@metaengine/protobuf-react` will be documented in this file.
 
+## [1.0.1] - 2026-12-01
+
+Maintenance release. Updated package publishing metadata.
+
+### Bug Fixes
+
+- `--options-threshold` now reads its value as a decimal number. Values such as `5` were rejected, and `10` was applied as `4`.
+
+### Changes
+
+- The npm README links the package guide and shows how to pin the MetaEngine CLI in a project.
+- The package homepage points to the package guide on metaengine.eu.
+
 ## [1.0.0] - 2026-05-28
 
 Initial public release.
