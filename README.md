@@ -45,6 +45,12 @@ gRPC/Connect transport over the native Fetch API, with optional TanStack Query (
 
 ---
 
+## Upgrading to 2.0.0
+
+Regenerate clients, codecs and models together. Check singleton members for `undefined` before using their value. Use a Connect server and supply a duplex-capable transport for bidirectional calls.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 ```bash

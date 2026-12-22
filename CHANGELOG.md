@@ -2,6 +2,14 @@
 
 All notable changes to `@metaengine/protobuf-react` will be documented in this file.
 
+## [2.0.0]
+
+Generated React clients preserve singleton oneof presence, encode 64-bit integers as decimal strings and reject unsafe numbers. Streams use Connect JSON envelopes and report terminal errors.
+
+**Migration** Regenerate clients, codecs and models together. Check singleton members for `undefined` before using their value. Use a Connect server and supply a duplex-capable transport for bidirectional calls.
+
+[Generator 2.0.0](https://www.nuget.org/packages/MetaEngine.TypeScript.Protobuf.React/2.0.0)
+
 ## [1.0.1] - 2026-12-01
 
 Maintenance release. Updated package publishing metadata.
